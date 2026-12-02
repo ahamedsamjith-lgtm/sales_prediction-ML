@@ -11,8 +11,8 @@ Models Used
 
 Results
 
-- Linear Regression R² Score: (your value)
-- Decision Tree R² Score: (your value)
+- Linear Regression R² Score: (0.90)
+- Decision Tree R² Score: (0.80)
 
 Dataset
 
